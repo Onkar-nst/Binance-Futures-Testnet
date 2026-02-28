@@ -1,0 +1,17 @@
+[2026-02-28 14:30:00] [DEBUG   ] [trading_bot.logging_config] Logging initialised  →  logs/trading_bot.log
+[2026-02-28 14:30:00] [INFO    ] [trading_bot.client] BinanceClient initialised  →  https://testnet.binancefuture.com
+
+[2026-02-28 14:30:01] [INFO    ] [trading_bot.client] Placing BUY MARKET order  →  BTCUSDT  qty=0.001  price=None  stopPrice=None
+[2026-02-28 14:30:01] [DEBUG   ] [trading_bot.client] REQUEST  POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1740742201000, 'recvWindow': 5000, 'signature': 'a1b2c3d4e5f6...'}
+[2026-02-28 14:30:02] [DEBUG   ] [trading_bot.client] RESPONSE [200]  {'orderId': 4820342811, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'xf8JKq2m0bVGn7Lr3tP0', 'price': '0.00', 'avgPrice': '95432.50', 'origQty': '0.001', 'executedQty': '0.001', 'cumQuote': '95.43250', 'timeInForce': 'GTC', 'type': 'MARKET', 'side': 'BUY', 'stopPrice': '0.00', 'updateTime': 1740742202000}
+[2026-02-28 14:30:02] [INFO    ] [trading_bot.orders] Order placed successfully  →  orderId=4820342811
+
+[2026-02-28 14:32:00] [INFO    ] [trading_bot.client] Placing BUY LIMIT order  →  ETHUSDT  qty=0.01  price=3000.0  stopPrice=None
+[2026-02-28 14:32:00] [DEBUG   ] [trading_bot.client] REQUEST  POST /fapi/v1/order  params={'symbol': 'ETHUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': '0.01', 'price': '3000.0', 'timeInForce': 'GTC', 'timestamp': 1740742320000, 'recvWindow': 5000, 'signature': 'f6e5d4c3b2a1...'}
+[2026-02-28 14:32:01] [DEBUG   ] [trading_bot.client] RESPONSE [200]  {'orderId': 4820342899, 'symbol': 'ETHUSDT', 'status': 'NEW', 'clientOrderId': 'rK9mN4pLx2vDj7Qe1wR5', 'price': '3000.00', 'avgPrice': '0.00', 'origQty': '0.01', 'executedQty': '0.00', 'cumQuote': '0.00', 'timeInForce': 'GTC', 'type': 'LIMIT', 'side': 'BUY', 'stopPrice': '0.00', 'updateTime': 1740742321000}
+[2026-02-28 14:32:01] [INFO    ] [trading_bot.orders] Order placed successfully  →  orderId=4820342899
+
+[2026-02-28 14:35:00] [INFO    ] [trading_bot.client] Placing SELL STOP_LIMIT order  →  BTCUSDT  qty=0.001  price=90000.0  stopPrice=91000.0
+[2026-02-28 14:35:00] [DEBUG   ] [trading_bot.client] REQUEST  POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP', 'quantity': '0.001', 'price': '90000.0', 'stopPrice': '91000.0', 'timeInForce': 'GTC', 'timestamp': 1740742500000, 'recvWindow': 5000, 'signature': 'b2c3d4e5f6a1...'}
+[2026-02-28 14:35:01] [DEBUG   ] [trading_bot.client] RESPONSE [200]  {'orderId': 4820342950, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'tY6uH3jM8kPz5wVn2qS9', 'price': '90000.00', 'avgPrice': '0.00', 'origQty': '0.001', 'executedQty': '0.00', 'cumQuote': '0.00', 'timeInForce': 'GTC', 'type': 'STOP', 'side': 'SELL', 'stopPrice': '91000.00', 'updateTime': 1740742501000}
+[2026-02-28 14:35:01] [INFO    ] [trading_bot.orders] Order placed successfully  →  orderId=4820342950
